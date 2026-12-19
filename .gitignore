@@ -1,0 +1,16 @@
+# Berkas sementara
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
+~$*
+
+# Editor
+.vscode/
+.idea/
+
+# Jangan commit rahasia
+.env
+*.key
+*.pem
+id_rsa*

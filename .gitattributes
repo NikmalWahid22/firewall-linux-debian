@@ -1,0 +1,6 @@
+# Skrip Linux harus berakhiran baris LF. Kalau jadi CRLF di Windows,
+# skrip gagal di Debian dengan error "\r: command not found".
+* text=auto
+*.sh text eol=lf
+konfigurasi/enp0s8 text eol=lf
+*.png binary

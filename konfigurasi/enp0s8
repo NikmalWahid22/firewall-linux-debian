@@ -1,0 +1,6 @@
+# Salin ke /etc/network/interfaces.d/enp0s8 di VM Debian
+# Mengaktifkan adapter Host-only (Adapter 2 di VirtualBox) lewat DHCP.
+# Nama interface: huruf "s" lalu angka NOL, bukan huruf O.
+# Sesuaikan kalau nama interface di VM kamu berbeda (cek dengan: ip -br a).
+allow-hotplug enp0s8
+iface enp0s8 inet dhcp
